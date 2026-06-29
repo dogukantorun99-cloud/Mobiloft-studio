@@ -1,0 +1,6 @@
+{
+  "name": "NeoRunner AI",
+  "description": "Infinite level runner with adaptive AI balancing, custom chaos events, and dynamic IAP monetization mechanics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
